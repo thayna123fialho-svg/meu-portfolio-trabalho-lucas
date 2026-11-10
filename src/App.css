@@ -1,0 +1,277 @@
+/* Estilização geral */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0f0f17;
+  color: #ffffff;
+}
+
+/* Cabeçalho */
+.header {
+  width: 100%;
+  padding: 20px 8%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #151520;
+  border-bottom: 1px solid #292938;
+  position: fixed;
+}
+
+.logo h2 {
+  color: #a78bfa;
+  margin: 0;
+  font-size: 26px;
+}
+
+.header nav {
+  display: flex;
+  gap: 25px;
+}
+
+.header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.header nav a:hover {
+  color: #a78bfa;
+}
+
+/* Apresentação inicial */
+#inicio {
+  min-height: 70vh;
+  padding: 80px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#inicio h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: #a78bfa;
+}
+
+#inicio h2 {
+  font-size: 25px;
+  color: #d1d1e0;
+}
+
+#inicio p {
+  max-width: 600px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #b8b8c8;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #151520;
+  color: #b8b8c8;
+  border-top: 1px solid #292938;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .header nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  #inicio {
+    padding: 50px 8%;
+  }
+
+  #inicio h1 {
+    font-size: 32px;
+  }
+
+  #inicio h2 {
+    font-size: 21px;
+  }
+}
+/* Seção Sobre Mim */
+.sobre {
+  padding: 80px 10%;
+  background-color: #151520;
+}
+
+.sobre h2 {
+  font-size: 32px;
+  color: #a78bfa;
+  margin-bottom: 25px;
+}
+
+.sobre p {
+  max-width: 800px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #c5c5d5;
+  margin-bottom: 15px;
+}
+/* Seção de Habilidades */
+.habilidades {
+  padding: 80px 10%;
+}
+
+.habilidades h2 {
+  font-size: 32px;
+  color: #a78bfa;
+  margin-bottom: 20px;
+}
+
+.habilidades p {
+  color: #c5c5d5;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.habilidades-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.habilidade-card {
+  background-color: #1e1e2e;
+  border: 1px solid #a78bfa;
+  color: #ffffff;
+  padding: 15px 25px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.habilidade-card:hover {
+  background-color: #a78bfa;
+  color: #0f0f17;
+  transform: translateY(-5px);
+}
+/* SEÇÃO DE PROJETOS */
+.projetos {
+  padding: 90px 8%;
+  background: #11111b;
+  text-align: center;
+}
+
+.projetos h2 {
+  font-size: 36px;
+  color: #b794ff;
+  margin-bottom: 15px;
+}
+
+.projetos > p {
+  color: #c4c4d4;
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+
+.projetos-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.projeto-card {
+  background: #1b1b2b;
+  border: 1px solid #39304f;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.projeto-card:hover {
+  transform: translateY(-8px);
+  border-color: #a855f7;
+  box-shadow: 0 8px 25px rgba(168, 85, 247, 0.15);
+}
+
+.projeto-card h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.projeto-card p {
+  color: #c4c4d4;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.projeto-card button {
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.projeto-card button:hover {
+  background: #a855f7;
+  transform: scale(1.03);
+}
+
+.descricao-projeto {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #39304f;
+}
+.contato {
+  padding: 80px 8%;
+  text-align: center;
+  background: #0f0f17;
+}
+
+.contato h2 {
+  font-size: 36px;
+  color: #b794ff;
+  margin-bottom: 20px;
+}
+
+.contato p {
+  color: #c4c4d4;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.contato-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.contato-links a {
+  background: #8b5cf6;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.contato-links a:hover {
+  background: #a855f7;
+  transform: translateY(-3px);
+}
