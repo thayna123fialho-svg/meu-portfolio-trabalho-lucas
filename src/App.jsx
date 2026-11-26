@@ -40,7 +40,7 @@ function App() {
 
             <div className="inicio-foto">
               <img
-                src="/perfil.jpeg"
+                src="/perfil_portfolio.png"
                 alt="Foto de perfil de Thayná"
               />
             </div>

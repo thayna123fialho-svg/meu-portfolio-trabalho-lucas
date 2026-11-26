@@ -9,12 +9,16 @@ export default function Contato() {
       </p>
 
       <div className="contato-links">
-        <a href="mailto:seuemail@gmail.com">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=thayna123fialho@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+         
+        >
           Enviar e-mail
         </a>
 
         <a
-          href="https://www.linkedin.com/"
+          href="https://www.linkedin.com/in/thayn%C3%A1-fialho-805229273/"
           target="_blank"
           rel="noreferrer"
         >
@@ -22,7 +26,7 @@ export default function Contato() {
         </a>
 
         <a
-          href="https://github.com/"
+          href="https://github.com/thayna123fialho-svg"
           target="_blank"
           rel="noreferrer"
         >
